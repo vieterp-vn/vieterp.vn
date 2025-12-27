@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VietERP - Contact Wireframe</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Inter, system-ui, sans-serif; background: #FFFFFF; color: #111827; }
+
+    .annotation {
+      position: absolute;
+      background: #FEF3C7;
+      border: 1px dashed #F59E0B;
+      padding: 4px 8px;
+      font-size: 11px;
+      color: #92400E;
+      border-radius: 4px;
+      z-index: 100;
+    }
+
+    /* Contact Section */
+    .contact {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 96px 32px;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+    .section-label {
+      color: #0D9488;
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: 36px;
+      font-weight: 700;
+      color: #0A2540;
+      margin-bottom: 16px;
+    }
+    .section-subtitle {
+      font-size: 18px;
+      color: #374151;
+      max-width: 560px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 64px;
+      position: relative;
+    }
+
+    /* Contact Info */
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+    .info-card {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .info-icon {
+      width: 48px;
+      height: 48px;
+      background: #DBEAFE;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #1A4B7A;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .info-content h4 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #0A2540;
+      margin-bottom: 4px;
+    }
+    .info-content p {
+      font-size: 15px;
+      color: #374151;
+      line-height: 1.5;
+    }
+    .info-content a {
+      color: #1A4B7A;
+      text-decoration: none;
+    }
+    .info-content a:hover { text-decoration: underline; }
+
+    /* Social Links */
+    .social-links {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .social-link {
+      width: 44px;
+      height: 44px;
+      background: #F3F4F6;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #374151;
+      text-decoration: none;
+      font-size: 12px;
+      transition: all 0.2s;
+    }
+    .social-link:hover {
+      background: #1A4B7A;
+      color: white;
+    }
+
+    /* Map Placeholder */
+    .map-container {
+      margin-top: 32px;
+      position: relative;
+    }
+    .map-placeholder {
+      width: 100%;
+      height: 200px;
+      background: linear-gradient(135deg, #E5E7EB 0%, #D1D5DB 100%);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6B7280;
+      font-size: 13px;
+      border: 2px dashed #9CA3AF;
+    }
+
+    /* Contact Form */
+    .contact-form-container {
+      background: #F9FAFB;
+      border-radius: 24px;
+      padding: 40px;
+      position: relative;
+    }
+    .form-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #0A2540;
+      margin-bottom: 24px;
+    }
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .form-group.full { grid-column: span 2; }
+    .form-label {
+      font-size: 14px;
+      font-weight: 500;
+      color: #374151;
+    }
+    .form-label .required {
+      color: #EF4444;
+    }
+    .form-input {
+      padding: 14px 16px;
+      border: 1px solid #D1D5DB;
+      border-radius: 10px;
+      font-size: 15px;
+      color: #111827;
+      background: white;
+      transition: all 0.2s;
+    }
+    .form-input:focus {
+      outline: none;
+      border-color: #2563EB;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    }
+    .form-input::placeholder {
+      color: #9CA3AF;
+    }
+    textarea.form-input {
+      min-height: 120px;
+      resize: vertical;
+    }
+    .form-select {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%236B7280' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+      padding-right: 40px;
+    }
+
+    .form-checkbox {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .form-checkbox input {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: #1A4B7A;
+    }
+    .form-checkbox label {
+      font-size: 13px;
+      color: #6B7280;
+      line-height: 1.5;
+    }
+    .form-checkbox a {
+      color: #1A4B7A;
+    }
+
+    .btn-submit {
+      background: #1A4B7A;
+      color: white;
+      padding: 16px 32px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.2s;
+      margin-top: 8px;
+    }
+    .btn-submit:hover {
+      background: #2563EB;
+    }
+
+    /* Trust Badges */
+    .trust-badges {
+      display: flex;
+      gap: 24px;
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid #E5E7EB;
+    }
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: #6B7280;
+    }
+    .trust-badge .icon {
+      color: #10B981;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+      .contact-info { order: 2; }
+      .contact-form-container { order: 1; }
+    }
+    @media (max-width: 640px) {
+      .contact { padding: 64px 24px; }
+      .section-title { font-size: 28px; }
+      .contact-form-container { padding: 24px; }
+      .form-row { grid-template-columns: 1fr; }
+      .form-group.full { grid-column: span 1; }
+      .trust-badges { flex-direction: column; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <section class="contact">
+    <span class="annotation" style="top: 20px; left: 32px;">Section: white bg, 96px padding</span>
+
+    <!-- Section Header -->
+    <div class="section-header">
+      <div class="section-label">Liên hệ</div>
+      <h2 class="section-title">Bắt đầu hành trình chuyển đổi số</h2>
+      <p class="section-subtitle">
+        Liên hệ với đội ngũ tư vấn của chúng tôi để nhận báo giá và demo miễn phí.
+      </p>
+    </div>
+
+    <!-- Contact Grid -->
+    <div class="contact-grid">
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <span class="annotation" style="top: -25px; left: 0;">Info cards: 48px icon, 32px gap</span>
+
+        <div class="info-card">
+          <div class="info-icon">[M]</div>
+          <div class="info-content">
+            <h4>Địa chỉ văn phòng</h4>
+            <p>Công ty TNHH VIETERP<br>66 Võ Văn Tần, Phường Thanh Khê<br>Thành phố Đà Nẵng</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">[P]</div>
+          <div class="info-content">
+            <h4>Điện thoại</h4>
+            <p><a href="tel:+84924400003">0924.400.003</a></p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">[@]</div>
+          <div class="info-content">
+            <h4>Email</h4>
+            <p><a href="mailto:hi@konek.vn">hi@konek.vn</a></p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon">[T]</div>
+          <div class="info-content">
+            <h4>Giờ làm việc</h4>
+            <p>Thứ Hai - Thứ Sáu: 8:00 - 17:30</p>
+            <p>Thứ Bảy: 8:00 - 12:00</p>
+          </div>
+        </div>
+
+        <!-- Social Links -->
+        <div>
+          <span class="annotation" style="top: -25px; left: 0;">Social: 44x44px touch targets</span>
+          <div class="social-links">
+            <a href="#" class="social-link">FB</a>
+            <a href="#" class="social-link">LI</a>
+            <a href="#" class="social-link">YT</a>
+            <a href="#" class="social-link">ZL</a>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="map-container">
+          <span class="annotation" style="top: -25px; left: 0;">Map: Google Maps embed, 16px radius</span>
+          <div class="map-placeholder">
+            [Google Maps Embed]<br>
+            or Static Map Image
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-container">
+        <span class="annotation" style="top: -25px; right: 40px;">Form container: neutral-50 bg, 40px padding</span>
+        <h3 class="form-title">Gửi yêu cầu tư vấn</h3>
+
+        <form class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Họ và tên <span class="required">*</span></label>
+              <input type="text" class="form-input" placeholder="Nguyễn Văn A">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Số điện thoại <span class="required">*</span></label>
+              <input type="tel" class="form-input" placeholder="0909 xxx xxx">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Email <span class="required">*</span></label>
+              <input type="email" class="form-input" placeholder="email@company.com">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Tên công ty</label>
+              <input type="text" class="form-input" placeholder="Công ty ABC">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Quy mô doanh nghiệp</label>
+            <select class="form-input form-select">
+              <option value="">Chọn quy mô</option>
+              <option>1-10 nhân viên</option>
+              <option>11-50 nhân viên</option>
+              <option>51-200 nhân viên</option>
+              <option>200+ nhân viên</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Bạn quan tâm đến giải pháp nào?</label>
+            <select class="form-input form-select">
+              <option value="">Chọn giải pháp</option>
+              <option>ERP toàn diện</option>
+              <option>Quản lý sản xuất (MRP)</option>
+              <option>Quản lý bán hàng & CRM</option>
+              <option>Quản lý kho & logistics</option>
+              <option>Quản lý nhân sự (HRM)</option>
+              <option>Khác</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Nội dung yêu cầu</label>
+            <textarea class="form-input" placeholder="Mô tả ngắn gọn về nhu cầu của bạn..."></textarea>
+          </div>
+
+          <div class="form-checkbox">
+            <input type="checkbox" id="privacy">
+            <label for="privacy">Tôi đồng ý với <a href="#">Chính sách bảo mật</a> và cho phép VietERP liên hệ tư vấn.</label>
+          </div>
+
+          <button type="submit" class="btn-submit">
+            Gửi yêu cầu
+            <span>-></span>
+          </button>
+          <span class="annotation" style="bottom: 80px; right: 40px;">Button: primary-700, 16px font, 600 weight</span>
+
+          <!-- Trust Badges -->
+          <div class="trust-badges">
+            <div class="trust-badge">
+              <span class="icon">[*]</span>
+              Bảo mật SSL
+            </div>
+            <div class="trust-badge">
+              <span class="icon">[*]</span>
+              Phản hồi trong 24h
+            </div>
+            <div class="trust-badge">
+              <span class="icon">[*]</span>
+              Tư vấn miễn phí
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VietERP - Projects Wireframe</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Inter, system-ui, sans-serif; background: #F9FAFB; color: #111827; }
+
+    .annotation {
+      position: absolute;
+      background: #FEF3C7;
+      border: 1px dashed #F59E0B;
+      padding: 4px 8px;
+      font-size: 11px;
+      color: #92400E;
+      border-radius: 4px;
+      z-index: 100;
+    }
+
+    /* Projects Section */
+    .projects {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 96px 32px;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .section-label {
+      color: #0D9488;
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: 36px;
+      font-weight: 700;
+      color: #0A2540;
+      margin-bottom: 16px;
+    }
+    .section-subtitle {
+      font-size: 18px;
+      color: #374151;
+      max-width: 640px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Filter Tabs */
+    .filter-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+      position: relative;
+    }
+    .filter-tab {
+      padding: 10px 20px;
+      border-radius: 9999px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #374151;
+      background: white;
+      border: 1px solid #E5E7EB;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .filter-tab:hover { border-color: #1A4B7A; color: #1A4B7A; }
+    .filter-tab.active {
+      background: #1A4B7A;
+      color: white;
+      border-color: #1A4B7A;
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      position: relative;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #E5E7EB;
+      transition: all 0.3s ease;
+    }
+    .project-card:hover {
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      transform: translateY(-4px);
+    }
+    .project-image {
+      width: 100%;
+      height: 200px;
+      background: linear-gradient(135deg, #E5E7EB 0%, #D1D5DB 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6B7280;
+      font-size: 13px;
+      position: relative;
+    }
+    .project-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: #0D9488;
+      color: white;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .project-content {
+      padding: 24px;
+    }
+    .project-category {
+      font-size: 12px;
+      color: #6B7280;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 8px;
+    }
+    .project-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #0A2540;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+    .project-desc {
+      font-size: 14px;
+      color: #6B7280;
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+    .project-tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .project-tag {
+      background: #F3F4F6;
+      color: #374151;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+    }
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #1A4B7A;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .project-link:hover { text-decoration: underline; }
+
+    /* Featured Project (Large) */
+    .project-card.featured {
+      grid-column: span 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .project-card.featured .project-image {
+      height: 100%;
+      min-height: 300px;
+    }
+    .project-card.featured .project-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 32px;
+    }
+    .project-card.featured .project-title {
+      font-size: 24px;
+    }
+
+    /* Stats Row */
+    .project-stats {
+      display: flex;
+      gap: 24px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid #E5E7EB;
+    }
+    .stat {
+      text-align: left;
+    }
+    .stat-value {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0A2540;
+    }
+    .stat-label {
+      font-size: 12px;
+      color: #6B7280;
+    }
+
+    /* CTA */
+    .projects-cta {
+      text-align: center;
+      margin-top: 48px;
+    }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      border: 2px solid #1A4B7A;
+      color: #1A4B7A;
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .btn-outline:hover {
+      background: #1A4B7A;
+      color: white;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .projects-grid { grid-template-columns: repeat(2, 1fr); }
+      .project-card.featured { grid-column: span 2; grid-template-columns: 1fr; }
+      .project-card.featured .project-image { min-height: 200px; }
+    }
+    @media (max-width: 640px) {
+      .projects { padding: 64px 24px; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .project-card.featured { grid-column: span 1; }
+      .filter-tabs { gap: 6px; }
+      .filter-tab { padding: 8px 14px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <section class="projects">
+    <span class="annotation" style="top: 20px; left: 32px;">Background: neutral-50</span>
+
+    <!-- Section Header -->
+    <div class="section-header">
+      <div class="section-label">Dự án tiêu biểu</div>
+      <h2 class="section-title">Các dự án đã triển khai thành công</h2>
+      <p class="section-subtitle">
+        Khám phá những dự án chuyển đổi số mà VietERP đã đồng hành cùng các doanh nghiệp hàng đầu Việt Nam.
+      </p>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs">
+      <span class="annotation" style="top: -25px; left: 50%; transform: translateX(-50%);">Tabs: pill style, hover states</span>
+      <button class="filter-tab active">Tất cả</button>
+      <button class="filter-tab">Sản xuất</button>
+      <button class="filter-tab">Bán lẻ</button>
+      <button class="filter-tab">Dịch vụ</button>
+      <button class="filter-tab">Logistics</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid">
+      <span class="annotation" style="top: -25px; left: 0;">Grid: 3 cols desktop, 32px gap</span>
+
+      <!-- Featured Project -->
+      <div class="project-card featured">
+        <div class="project-image">
+          <div class="project-badge">Featured</div>
+          [Project Screenshot]<br>800x600
+        </div>
+        <div class="project-content">
+          <div class="project-category">Sản xuất</div>
+          <h3 class="project-title">Tập đoàn ABC - Hệ thống ERP toàn diện</h3>
+          <p class="project-desc">
+            Triển khai hệ thống quản trị tổng thể cho tập đoàn sản xuất với 5 nhà máy và hơn 2000 nhân viên, bao gồm các module sản xuất, kho vận, tài chính và nhân sự.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">Odoo</span>
+            <span class="project-tag">Manufacturing</span>
+            <span class="project-tag">HR</span>
+          </div>
+          <div class="project-stats">
+            <div class="stat">
+              <div class="stat-value">40%</div>
+              <div class="stat-label">Tăng hiệu suất</div>
+            </div>
+            <div class="stat">
+              <div class="stat-value">2000+</div>
+              <div class="stat-label">Người dùng</div>
+            </div>
+          </div>
+          <a href="#" class="project-link" style="margin-top:16px;">Xem chi tiết -></a>
+        </div>
+      </div>
+
+      <!-- Regular Projects -->
+      <div class="project-card">
+        <div class="project-image">[Screenshot]<br>800x600</div>
+        <div class="project-content">
+          <div class="project-category">Bán lẻ</div>
+          <h3 class="project-title">Chuỗi siêu thị XYZ - POS & Inventory</h3>
+          <p class="project-desc">Hệ thống POS và quản lý kho cho 50+ cửa hàng trên toàn quốc.</p>
+          <div class="project-tags">
+            <span class="project-tag">POS</span>
+            <span class="project-tag">Inventory</span>
+          </div>
+          <a href="#" class="project-link">Xem chi tiết -></a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">[Screenshot]<br>800x600</div>
+        <div class="project-content">
+          <div class="project-category">Dịch vụ</div>
+          <h3 class="project-title">Công ty DEF - CRM & Helpdesk</h3>
+          <p class="project-desc">Giải pháp chăm sóc khách hàng và quản lý ticket cho doanh nghiệp dịch vụ.</p>
+          <div class="project-tags">
+            <span class="project-tag">CRM</span>
+            <span class="project-tag">Helpdesk</span>
+          </div>
+          <a href="#" class="project-link">Xem chi tiết -></a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">[Screenshot]<br>800x600</div>
+        <div class="project-content">
+          <div class="project-category">Logistics</div>
+          <h3 class="project-title">Vận tải GHI - Fleet Management</h3>
+          <p class="project-desc">Hệ thống quản lý đội xe và tối ưu lộ trình cho 200+ xe tải.</p>
+          <div class="project-tags">
+            <span class="project-tag">Fleet</span>
+            <span class="project-tag">GPS</span>
+          </div>
+          <a href="#" class="project-link">Xem chi tiết -></a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">[Screenshot]<br>800x600</div>
+        <div class="project-content">
+          <div class="project-category">Sản xuất</div>
+          <h3 class="project-title">Nhà máy JKL - MRP & Quality</h3>
+          <p class="project-desc">Module hoạch định sản xuất và kiểm soát chất lượng.</p>
+          <div class="project-tags">
+            <span class="project-tag">MRP</span>
+            <span class="project-tag">QC</span>
+          </div>
+          <a href="#" class="project-link">Xem chi tiết -></a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">[Screenshot]<br>800x600</div>
+        <div class="project-content">
+          <div class="project-category">Dịch vụ</div>
+          <h3 class="project-title">Khách sạn MNO - Booking System</h3>
+          <p class="project-desc">Hệ thống đặt phòng và quản lý khách sạn 4 sao.</p>
+          <div class="project-tags">
+            <span class="project-tag">Booking</span>
+            <span class="project-tag">PMS</span>
+          </div>
+          <a href="#" class="project-link">Xem chi tiết -></a>
+        </div>
+      </div>
+    </div>
+
+    <span class="annotation" style="bottom: 120px; right: 32px;">Cards: hover shadow + translateY(-4px)</span>
+
+    <!-- CTA -->
+    <div class="projects-cta">
+      <a href="#" class="btn-outline">
+        Xem tất cả dự án
+        <span>-></span>
+      </a>
+    </div>
+  </section>
+</body>
+</html>

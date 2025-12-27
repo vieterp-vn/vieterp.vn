@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "about": "Giới thiệu",
+    "projects": "Dự án",
+    "contact": "Liên hệ"
+  },
+  "hero": {
+    "badge": "Giải pháp ERP hàng đầu Việt Nam",
+    "title": "Giải pháp quản trị doanh nghiệp",
+    "titleHighlight": "thông minh",
+    "subtitle": "VietERP cung cấp hệ thống ERP toàn diện, giúp doanh nghiệp Việt Nam tối ưu hóa quy trình và tăng trưởng bền vững.",
+    "cta": "Tư vấn miễn phí",
+    "ctaSecondary": "Xem dự án",
+    "stats": {
+      "projects": "Dự án triển khai",
+      "experience": "Năm kinh nghiệm",
+      "countries": "Quốc gia"
+    },
+    "philosophy": "Rõ ràng → Hiệu quả → Chủ động"
+  },
+  "about": {
+    "label": "Về chúng tôi",
+    "title": "Đối tác tin cậy cho doanh nghiệp Việt",
+    "subtitle": "VietERP là đơn vị tiên phong trong lĩnh vực triển khai giải pháp ERP tại Việt Nam, với hơn 10 năm kinh nghiệm phục vụ hàng trăm doanh nghiệp.",
+    "contentTitle": "Chúng tôi giúp doanh nghiệp chuyển đổi số thành công",
+    "contentDesc": "Với đội ngũ chuyên gia giàu kinh nghiệm và phương pháp triển khai đã được kiểm chứng, VietERP cam kết mang đến giải pháp ERP phù hợp nhất cho từng doanh nghiệp.",
+    "features": {
+      "team": "Đội ngũ 50+ chuyên gia tư vấn và kỹ thuật",
+      "method": "Phương pháp triển khai chuẩn quốc tế",
+      "support": "Hỗ trợ 24/7 và đào tạo chuyên sâu",
+      "security": "Cam kết bảo mật dữ liệu tuyệt đối"
+    },
+    "experience": "Năm kinh nghiệm",
+    "valuesTitle": "5 Giá trị cốt lõi",
+    "values": {
+      "clarity": { "title": "Rõ ràng", "desc": "Nền tảng của niềm tin - Báo cáo trung thực, ghi nhận rõ ràng" },
+      "efficiency": { "title": "Hiệu quả thực tế", "desc": "Động lực phát triển - Mọi việc đo bằng kết quả" },
+      "learnfast": { "title": "Học nhanh - Sửa nhanh", "desc": "Nền tảng đổi mới - Ghi lỗi, chia sẻ, sửa trong 3 ngày" },
+      "respect": { "title": "Tôn trọng con người", "desc": "Chất keo của hợp tác - Lắng nghe, phản hồi thẳng" },
+      "security": { "title": "Bảo mật & Tin cậy", "desc": "Hệ thống bảo vệ rõ ràng - Phân quyền, ghi log" }
+    }
+  },
+  "projects": {
+    "label": "Dự án tiêu biểu",
+    "title": "Các dự án đã triển khai thành công",
+    "subtitle": "Khám phá những dự án chuyển đổi số mà VietERP đã đồng hành cùng các doanh nghiệp hàng đầu.",
+    "categories": {
+      "all": "Tất cả",
+      "fintech": "Fintech",
+      "manufacturing": "Sản xuất",
+      "retail": "Bán lẻ",
+      "services": "Dịch vụ",
+      "logistics": "Logistics"
+    },
+    "items": {
+      "vnpay": {
+        "title": "VNPAY - Hệ thống ERP Fintech",
+        "description": "Triển khai hệ thống quản trị toàn diện cho nền tảng thanh toán hàng đầu Việt Nam với hơn 1000 người dùng."
+      },
+      "hungphat": {
+        "title": "Hưng Phát USA - Quản lý Sản xuất",
+        "description": "Hệ thống quản lý sản xuất, kế toán quản trị và dự án cho doanh nghiệp xuất khẩu sang Mỹ."
+      },
+      "tuanhuy": {
+        "title": "Tuấn Huy Group - ERP Toàn diện",
+        "description": "Giải pháp ERP đầy đủ bao gồm Sales, Inventory, Purchasing cho tập đoàn sản xuất."
+      },
+      "pizzahut": {
+        "title": "Pizza Hut Vietnam - POS & Sales",
+        "description": "Hệ thống bán hàng và POS cho chuỗi nhà hàng Pizza Hut tại Việt Nam."
+      },
+      "aikhinhin": {
+        "title": "Ai Khí Nhìn - Retail POS",
+        "description": "Giải pháp POS và quản lý bán hàng cho chuỗi cửa hàng bán lẻ thiết bị."
+      },
+      "beumer": {
+        "title": "Beumer Group - Logistics ERP",
+        "description": "Hệ thống quản lý mua hàng, nhân sự và kho cho tập đoàn logistics quốc tế từ Đức."
+      },
+      "cxa": {
+        "title": "CXA Group - CRM Insurance",
+        "description": "Nền tảng CRM và chăm sóc khách hàng cho công ty bảo hiểm Singapore."
+      }
+    },
+    "badges": {
+      "international": "Quốc tế"
+    },
+    "viewDetails": "Liên hệ tư vấn"
+  },
+  "contact": {
+    "label": "Liên hệ",
+    "title": "Bắt đầu hành trình chuyển đổi số",
+    "subtitle": "Liên hệ với đội ngũ tư vấn của chúng tôi để nhận báo giá và demo miễn phí.",
+    "formTitle": "Gửi yêu cầu tư vấn",
+    "info": {
+      "address": "Địa chỉ văn phòng",
+      "phone": "Điện thoại",
+      "email": "Email",
+      "hours": "Giờ làm việc",
+      "hoursValue": "Thứ Hai - Thứ Sáu: 8:00 - 17:30"
+    },
+    "form": {
+      "name": "Họ và tên",
+      "phone": "Số điện thoại",
+      "email": "Email",
+      "company": "Tên công ty",
+      "message": "Nội dung yêu cầu",
+      "messagePlaceholder": "Mô tả ngắn gọn về nhu cầu của bạn...",
+      "submit": "Gửi yêu cầu",
+      "submitting": "Đang gửi..."
+    },
+    "validation": {
+      "nameRequired": "Vui lòng nhập họ tên",
+      "phoneInvalid": "Số điện thoại không hợp lệ",
+      "emailInvalid": "Email không hợp lệ"
+    },
+    "trust": {
+      "ssl": "Bảo mật SSL",
+      "response": "Phản hồi trong 24h",
+      "free": "Tư vấn miễn phí"
+    }
+  },
+  "footer": {
+    "links": "Liên kết",
+    "contactTitle": "Liên hệ",
+    "copyright": "Đã đăng ký bản quyền"
+  }
+}

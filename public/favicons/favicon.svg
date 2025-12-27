@@ -1,0 +1,47 @@
+<svg width="440" height="325" viewBox="180 155 440 325" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Khối trên, vát phải 45°  -->
+  <path
+    d="M425 175
+      H600
+      L525 260
+      H410
+      V190
+      Q410 175 425 175
+      Z"
+    fill="#74B4DC"/>
+    
+  
+  <!-- Khối giữa, vát phải 45° -->
+  <path
+    d="M315 275
+       H515
+       L415 375
+       L400 360
+       H300
+       V290
+       Q300 275 315 275
+       Z"
+    fill="#4080B6"/>
+
+  <!-- Thanh chéo / tam giác -->
+  <path
+    d="M475 315
+       L600 460
+       H490
+       L415 375
+       Z"
+    fill="#275080"/>
+
+  <!-- Khối dưới -->
+  <path
+  d="M230 375
+     H395
+     V445
+     Q395 460 380 460
+     H200
+     V390
+     Q200 375 215 375
+     Z"
+  fill="#1E3B5F"/>
+</svg>

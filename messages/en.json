@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Vietnam's Leading ERP Solution",
+    "title": "Smart Enterprise",
+    "titleHighlight": "Management Solution",
+    "subtitle": "VietERP provides comprehensive ERP systems, helping Vietnamese businesses optimize processes and achieve sustainable growth.",
+    "cta": "Free Consultation",
+    "ctaSecondary": "View Projects",
+    "stats": {
+      "projects": "Projects Deployed",
+      "experience": "Years Experience",
+      "countries": "Countries"
+    },
+    "philosophy": "Clarity → Efficiency → Autonomy"
+  },
+  "about": {
+    "label": "About Us",
+    "title": "Trusted Partner for Vietnamese Businesses",
+    "subtitle": "VietERP is a pioneer in ERP implementation in Vietnam, with over 10 years of experience serving hundreds of enterprises.",
+    "contentTitle": "We help businesses succeed in digital transformation",
+    "contentDesc": "With experienced experts and proven implementation methods, VietERP is committed to delivering the most suitable ERP solution for each business.",
+    "features": {
+      "team": "Team of 50+ consultants and technical experts",
+      "method": "International standard implementation methodology",
+      "support": "24/7 support and comprehensive training",
+      "security": "Absolute data security commitment"
+    },
+    "experience": "Years Experience",
+    "valuesTitle": "5 Core Values",
+    "values": {
+      "clarity": { "title": "Clarity", "desc": "Foundation of trust - Honest reports, clear documentation" },
+      "efficiency": { "title": "Real Efficiency", "desc": "Growth driver - Everything measured by results" },
+      "learnfast": { "title": "Learn Fast - Fix Fast", "desc": "Innovation foundation - Log errors, share, fix in 3 days" },
+      "respect": { "title": "Respect People", "desc": "Collaboration glue - Listen actively, give direct feedback" },
+      "security": { "title": "Security & Trust", "desc": "Clear protection system - Access control, audit logs" }
+    }
+  },
+  "projects": {
+    "label": "Featured Projects",
+    "title": "Successfully Deployed Projects",
+    "subtitle": "Explore the digital transformation projects that VietERP has partnered with leading enterprises.",
+    "categories": {
+      "all": "All",
+      "fintech": "Fintech",
+      "manufacturing": "Manufacturing",
+      "retail": "Retail",
+      "services": "Services",
+      "logistics": "Logistics"
+    },
+    "items": {
+      "vnpay": {
+        "title": "VNPAY - Fintech ERP System",
+        "description": "Comprehensive management system for Vietnam's leading payment platform with 1000+ users."
+      },
+      "hungphat": {
+        "title": "Hung Phat USA - Manufacturing Management",
+        "description": "Production management, accounting and project system for US export business."
+      },
+      "tuanhuy": {
+        "title": "Tuan Huy Group - Full ERP",
+        "description": "Complete ERP solution including Sales, Inventory, Purchasing for manufacturing group."
+      },
+      "pizzahut": {
+        "title": "Pizza Hut Vietnam - POS & Sales",
+        "description": "Sales and POS system for Pizza Hut restaurant chain in Vietnam."
+      },
+      "aikhinhin": {
+        "title": "Ai Khi Nhin - Retail POS",
+        "description": "POS and sales management solution for retail equipment store chain."
+      },
+      "beumer": {
+        "title": "Beumer Group - Logistics ERP",
+        "description": "Purchasing, HR and inventory management for international logistics group from Germany."
+      },
+      "cxa": {
+        "title": "CXA Group - CRM Insurance",
+        "description": "CRM and customer care platform for Singapore insurance company."
+      }
+    },
+    "badges": {
+      "international": "International"
+    },
+    "viewDetails": "Contact Us"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Start Your Digital Transformation Journey",
+    "subtitle": "Contact our consulting team for a free quote and demo.",
+    "formTitle": "Send Consultation Request",
+    "info": {
+      "address": "Office Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Working Hours",
+      "hoursValue": "Monday - Friday: 8:00 AM - 5:30 PM"
+    },
+    "form": {
+      "name": "Full Name",
+      "phone": "Phone Number",
+      "email": "Email",
+      "company": "Company Name",
+      "message": "Request Details",
+      "messagePlaceholder": "Briefly describe your needs...",
+      "submit": "Send Request",
+      "submitting": "Sending..."
+    },
+    "validation": {
+      "nameRequired": "Please enter your name",
+      "phoneInvalid": "Invalid phone number",
+      "emailInvalid": "Invalid email"
+    },
+    "trust": {
+      "ssl": "SSL Secured",
+      "response": "24h Response",
+      "free": "Free Consultation"
+    }
+  },
+  "footer": {
+    "links": "Links",
+    "contactTitle": "Contact",
+    "copyright": "All rights reserved"
+  }
+}

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VietERP - About Wireframe</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Inter, system-ui, sans-serif; background: #FFFFFF; color: #111827; }
+
+    .annotation {
+      position: absolute;
+      background: #FEF3C7;
+      border: 1px dashed #F59E0B;
+      padding: 4px 8px;
+      font-size: 11px;
+      color: #92400E;
+      border-radius: 4px;
+      z-index: 100;
+    }
+
+    /* About Section */
+    .about {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 96px 32px;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+    .section-label {
+      color: #0D9488;
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: 36px;
+      font-weight: 700;
+      color: #0A2540;
+      margin-bottom: 16px;
+    }
+    .section-subtitle {
+      font-size: 18px;
+      color: #374151;
+      max-width: 640px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Two Column Layout */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      margin-bottom: 80px;
+    }
+
+    .about-image {
+      position: relative;
+    }
+    .image-placeholder {
+      width: 100%;
+      height: 400px;
+      background: linear-gradient(135deg, #F3F4F6 0%, #E5E7EB 100%);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6B7280;
+      font-size: 14px;
+      border: 2px dashed #9CA3AF;
+    }
+    .experience-badge {
+      position: absolute;
+      bottom: -20px;
+      right: 40px;
+      background: #1A4B7A;
+      color: white;
+      padding: 20px 24px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .experience-badge .number {
+      font-size: 36px;
+      font-weight: 700;
+    }
+    .experience-badge .label {
+      font-size: 12px;
+      opacity: 0.9;
+    }
+
+    .about-content h3 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #0A2540;
+      margin-bottom: 16px;
+    }
+    .about-content p {
+      font-size: 16px;
+      color: #374151;
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+
+    .feature-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .feature-icon {
+      width: 24px;
+      height: 24px;
+      background: #CCFBF1;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #0D9488;
+      font-size: 12px;
+      flex-shrink: 0;
+    }
+    .feature-text {
+      font-size: 15px;
+      color: #374151;
+    }
+
+    /* Values Grid */
+    .values-section {
+      background: #F9FAFB;
+      border-radius: 24px;
+      padding: 48px;
+      position: relative;
+    }
+    .values-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #0A2540;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+    }
+    .value-card {
+      text-align: center;
+      padding: 24px;
+    }
+    .value-icon {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, #DBEAFE 0%, #CCFBF1 100%);
+      border-radius: 12px;
+      margin: 0 auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+    .value-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #0A2540;
+      margin-bottom: 8px;
+    }
+    .value-desc {
+      font-size: 14px;
+      color: #6B7280;
+      line-height: 1.5;
+    }
+
+    /* Team Preview */
+    .team-preview {
+      margin-top: 80px;
+      text-align: center;
+      position: relative;
+    }
+    .team-avatars {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+    .team-avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: #E5E7EB;
+      border: 3px solid white;
+      margin-left: -12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      color: #6B7280;
+    }
+    .team-avatar:first-child { margin-left: 0; }
+    .team-avatar.more {
+      background: #1A4B7A;
+      color: white;
+      font-weight: 600;
+    }
+    .team-text {
+      font-size: 16px;
+      color: #374151;
+    }
+    .team-link {
+      color: #1A4B7A;
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .about-grid { grid-template-columns: 1fr; gap: 40px; }
+      .values-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .about { padding: 64px 24px; }
+      .section-title { font-size: 28px; }
+      .values-grid { grid-template-columns: 1fr; }
+      .values-section { padding: 32px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <section class="about">
+    <span class="annotation" style="top: 20px; left: 32px;">Section: 96px padding, max-width 1280px</span>
+
+    <!-- Section Header -->
+    <div class="section-header">
+      <span class="annotation" style="top: -25px; left: 50%; transform: translateX(-50%);">Label: secondary-700, uppercase</span>
+      <div class="section-label">Về chúng tôi</div>
+      <h2 class="section-title">Đối tác tin cậy cho doanh nghiệp Việt</h2>
+      <p class="section-subtitle">
+        VietERP là đơn vị tiên phong trong lĩnh vực triển khai giải pháp ERP tại Việt Nam, với hơn 10 năm kinh nghiệm phục vụ hàng trăm doanh nghiệp.
+      </p>
+    </div>
+
+    <!-- Two Column About -->
+    <div class="about-grid">
+      <div class="about-image">
+        <span class="annotation" style="top: -25px; left: 0;">Image: Team photo or office, 4:3 ratio</span>
+        <div class="image-placeholder">
+          [Team Photo / Office Image]<br>
+          800x600 WebP
+        </div>
+        <div class="experience-badge">
+          <div class="number">10+</div>
+          <div class="label">Năm kinh nghiệm</div>
+        </div>
+        <span class="annotation" style="bottom: -50px; right: 40px;">Badge: primary-700, overlay position</span>
+      </div>
+
+      <div class="about-content">
+        <h3>Chúng tôi giúp doanh nghiệp chuyển đổi số thành công</h3>
+        <p>
+          Với đội ngũ chuyên gia giàu kinh nghiệm và phương pháp triển khai đã được kiểm chứng, VietERP cam kết mang đến giải pháp ERP phù hợp nhất cho từng doanh nghiệp.
+        </p>
+
+        <div class="feature-list">
+          <span class="annotation" style="top: -25px; right: 0;">Feature list: check icons, 16px gap</span>
+          <div class="feature-item">
+            <div class="feature-icon">OK</div>
+            <div class="feature-text">Đội ngũ 50+ chuyên gia tư vấn và kỹ thuật</div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">OK</div>
+            <div class="feature-text">Phương pháp triển khai chuẩn quốc tế</div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">OK</div>
+            <div class="feature-text">Hỗ trợ 24/7 và đào tạo chuyên sâu</div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">OK</div>
+            <div class="feature-text">Cam kết bảo mật dữ liệu tuyệt đối</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Core Values -->
+    <div class="values-section">
+      <span class="annotation" style="top: -25px; left: 48px;">Card container: neutral-50 bg, 24px radius</span>
+      <h3 class="values-title">Giá trị cốt lõi</h3>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">[*]</div>
+          <div class="value-title">Chuyên nghiệp</div>
+          <div class="value-desc">Đội ngũ được đào tạo bài bản với chứng chỉ quốc tế</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">[*]</div>
+          <div class="value-title">Tận tâm</div>
+          <div class="value-desc">Luôn đặt lợi ích khách hàng làm trung tâm</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">[*]</div>
+          <div class="value-title">Sáng tạo</div>
+          <div class="value-desc">Không ngừng đổi mới để mang đến giải pháp tối ưu</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">[*]</div>
+          <div class="value-title">Tin cậy</div>
+          <div class="value-desc">Đảm bảo cam kết và bảo mật thông tin</div>
+        </div>
+      </div>
+      <span class="annotation" style="bottom: -25px; right: 48px;">Icons: Lucide, 24px, secondary gradient bg</span>
+    </div>
+
+    <!-- Team Preview -->
+    <div class="team-preview">
+      <span class="annotation" style="top: -25px; left: 50%; transform: translateX(-50%);">Team avatars: -12px overlap, 56px size</span>
+      <div class="team-avatars">
+        <div class="team-avatar">Ava1</div>
+        <div class="team-avatar">Ava2</div>
+        <div class="team-avatar">Ava3</div>
+        <div class="team-avatar">Ava4</div>
+        <div class="team-avatar more">+20</div>
+      </div>
+      <p class="team-text">
+        Gặp gỡ đội ngũ của chúng tôi - <a href="#" class="team-link">Xem tất cả</a>
+      </p>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<svg width="440" height="325" viewBox="0 0 440 325" xmlns="http://www.w3.org/2000/svg">
+  <!-- KONEK Logo Icon -->
+
+  <!-- Top block (sky blue, 45° angle) -->
+  <path
+    d="M245 20
+      H420
+      L345 105
+      H230
+      V35
+      Q230 20 245 20
+      Z"
+    fill="#7CB9E8"/>
+
+  <!-- Middle block (ocean blue, 45° angle) -->
+  <path
+    d="M135 120
+       H335
+       L235 220
+       L220 205
+       H120
+       V135
+       Q120 120 135 120
+       Z"
+    fill="#4A90D9"/>
+
+  <!-- Diagonal leg -->
+  <path
+    d="M295 160
+       L420 305
+       H310
+       L235 220
+       Z"
+    fill="#1B365D"/>
+
+  <!-- Bottom block (navy, rounded) -->
+  <path
+    d="M50 220
+     H215
+     V290
+     Q215 305 200 305
+     H20
+     V235
+     Q20 220 35 220
+     Z"
+    fill="#1B365D"/>
+</svg>
